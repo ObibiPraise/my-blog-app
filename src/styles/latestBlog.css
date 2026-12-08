@@ -1,0 +1,27 @@
+.blogpost .post {
+  display: flex;
+  gap: 1rem;
+}
+
+.blogpost .post .blog-image {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.post .blog {
+    width: 54%;
+    height: 250px;
+}
+.post .blog h1 :hover{
+    text-decoration: underline;
+    color: #8cc8e2;
+    cursor: pointer;
+}
+
+.blogpost .popular-image {
+  /* width: 30%; */
+  height: 60px;
+  object-fit: cover;
+  border-radius: 5px;
+}
